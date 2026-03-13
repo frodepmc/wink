@@ -1,0 +1,16 @@
+{
+  "name": "espacio",
+  "version": "1.0.0",
+  "description": "Landing experimental con auditoria responsive Playwright",
+  "main": "script.js",
+  "scripts": {
+    "audit:responsive": "node ./tools/responsive-audit.mjs",
+    "test": "echo \"No tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  }
+}

@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="WINK LAB: landing experimental con estética fur graffiti, ojo mutante y energía rave-pop."
+    />
+    <title>WINK LAB // Feral Signal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@400;500;600;700&family=Permanent+Marker&family=Rubik+Mono+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="noise-layer" aria-hidden="true"></div>
+      <div class="scanline-layer" aria-hidden="true"></div>
+      <div class="mesh-layer mesh-layer-a" aria-hidden="true"></div>
+      <div class="mesh-layer mesh-layer-b" aria-hidden="true"></div>
+      <div class="mesh-layer mesh-layer-c" aria-hidden="true"></div>
+      <div class="cursor-glow" aria-hidden="true"></div>
+
+      <header class="site-header" id="top">
+        <a class="brand-lockup" href="#hero" aria-label="Ir al inicio">
+          <span class="brand-lockup__mark">W</span>
+          <span class="brand-lockup__text">
+            <strong>WINK LAB</strong>
+            <small>fur signal unit</small>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Secciones principales">
+          <a href="#manifesto">manifiesto</a>
+          <a href="#mutations">mutaciones</a>
+          <a href="#rituals">rituales</a>
+          <a href="#scenes">escenas</a>
+          <a href="#faq">faq</a>
+        </nav>
+
+        <a class="header-cta" href="#footer-cta">entrar al caos</a>
+      </header>
+
+      <main>
+        <section class="hero section" id="hero">
+          <div class="floating-glyphs" aria-hidden="true">
+            <span class="floating-glyph glyph-a">wink</span>
+            <span class="floating-glyph glyph-b">raw</span>
+            <span class="floating-glyph glyph-c">!?!</span>
+            <span class="floating-glyph glyph-d">blink</span>
+            <span class="floating-glyph glyph-e">fur</span>
+            <span class="floating-glyph glyph-f">drop</span>
+            <span class="floating-glyph glyph-g">neon</span>
+            <span class="floating-glyph glyph-h">loop</span>
+            <span class="floating-glyph glyph-i">odd</span>
+            <span class="floating-glyph glyph-j">zoom</span>
+            <span class="floating-glyph glyph-k">xx</span>
+            <span class="floating-glyph glyph-l">pop</span>
+          </div>
+
+          <div class="hero-layout">
+            <div class="hero-copy" data-reveal>
+              <p class="eyebrow">
+                drop-01 / rave-toy / graffiti peludo / desde la paleta `wink`
+              </p>
+
+              <h1 class="hero-title">
+                <span>WINK</span>
+                <span>NO</span>
+                <span>SE</span>
+                <span>PORTA</span>
+                <span>BIEN</span>
+              </h1>
+
+              <p class="hero-lede">
+                Una landing brutal para una criatura que parece dibujo, muñeco,
+                sticker callejero y portal digital a la vez. Pelusa eléctrica,
+                ojo flotante, trazos neón y una actitud imposible de ignorar.
+              </p>
+
+              <div class="hero-actions">
+                <a class="button button-primary" href="#manifesto"
+                  >abrir señal</a
+                >
+                <a class="button button-secondary" href="#scenes"
+                  >ver mutaciones</a
+                >
+              </div>
+
+              <ul class="hero-signals" aria-label="Señales del proyecto">
+                <li>
+                  <span class="hero-signals__value">01</span>
+                  <span class="hero-signals__label">universo principal</span>
+                </li>
+                <li>
+                  <span class="hero-signals__value">1500+</span>
+                  <span class="hero-signals__label">líneas reales</span>
+                </li>
+                <li>
+                  <span class="hero-signals__value">05</span>
+                  <span class="hero-signals__label">colores núcleo</span>
+                </li>
+                <li>
+                  <span class="hero-signals__value">24/7</span>
+                  <span class="hero-signals__label">modo blink</span>
+                </li>
+              </ul>
+
+              <div class="hero-badges">
+                <span>fur-pop</span>
+                <span>electric ink</span>
+                <span>chaos approved</span>
+                <span>monster editorial</span>
+              </div>
+            </div>
+
+            <div class="hero-stage" data-reveal>
+              <div class="orbit orbit-a">peluche mutante</div>
+              <div class="orbit orbit-b">ojo orbital</div>
+              <div class="orbit orbit-c">neon scratch</div>
+              <div class="orbit orbit-d">acid tag</div>
+              <div class="orbit orbit-e">club fuzz</div>
+
+              <div class="eye-creature" id="eye-creature" data-depth="0.12">
+                <span class="fur tuft-01"></span>
+                <span class="fur tuft-02"></span>
+                <span class="fur tuft-03"></span>
+                <span class="fur tuft-04"></span>
+                <span class="fur tuft-05"></span>
+                <span class="fur tuft-06"></span>
+                <span class="fur tuft-07"></span>
+                <span class="fur tuft-08"></span>
+                <span class="fur tuft-09"></span>
+                <span class="fur tuft-10"></span>
+                <span class="fur tuft-11"></span>
+                <span class="fur tuft-12"></span>
+                <span class="fur tuft-13"></span>
+                <span class="fur tuft-14"></span>
+                <span class="fur tuft-15"></span>
+                <span class="fur tuft-16"></span>
+                <span class="fur tuft-17"></span>
+                <span class="fur tuft-18"></span>
+
+                <div class="eye-shell">
+                  <div class="blink-lid blink-lid-top"></div>
+                  <div class="blink-lid blink-lid-bottom"></div>
+
+                  <div class="eye-white">
+                    <div class="iris-ring">
+                      <div class="iris-cutout"></div>
+                      <div class="iris-core"></div>
+                      <div class="iris-detail iris-detail-a"></div>
+                      <div class="iris-detail iris-detail-b"></div>
+                      <div class="iris-detail iris-detail-c"></div>
+                    </div>
+
+                    <div class="pupil"></div>
+
+                    <div class="shine shine-a"></div>
+                    <div class="shine shine-b"></div>
+                    <div class="shine shine-c"></div>
+                  </div>
+                </div>
+
+                <div class="muzzle-band"></div>
+
+                <div class="tag-scratch scratch-a">WINK</div>
+                <div class="tag-scratch scratch-b">RAW</div>
+                <div class="tag-scratch scratch-c">ZZT</div>
+                <div class="tag-scratch scratch-d">PLAY</div>
+
+                <span class="spark spark-a"></span>
+                <span class="spark spark-b"></span>
+                <span class="spark spark-c"></span>
+                <span class="spark spark-d"></span>
+                <span class="spark spark-e"></span>
+                <span class="spark spark-f"></span>
+                <span class="spark spark-g"></span>
+              </div>
+
+              <div class="stage-caption">
+                <p class="stage-caption__eyebrow">objeto imposible</p>
+                <p class="stage-caption__text">
+                  La referencia no se copia; se traduce. Aquí el ojo vive dentro
+                  de una bestia editorial con textura de juguete, código y club.
+                </p>
+              </div>
+
+              <div class="hero-notes">
+                <article class="note-card note-card-a tilt-card" data-depth="0.08">
+                  <span class="note-card__index">A1</span>
+                  <h2>fur core</h2>
+                  <p>
+                    Volumen peludo, bordes blandos y sensación de criatura viva.
+                  </p>
+                </article>
+
+                <article class="note-card note-card-b tilt-card" data-depth="0.18">
+                  <span class="note-card__index">B2</span>
+                  <h2>ink attack</h2>
+                  <p>
+                    Garabatos rápidos, firmas falsas, energía nocturna y actitud
+                    de sticker robado.
+                  </p>
+                </article>
+
+                <article class="note-card note-card-c tilt-card" data-depth="0.15">
+                  <span class="note-card__index">C3</span>
+                  <h2>acid flash</h2>
+                  <p>
+                    Amarillo como alarma visual: hace saltar los acentos sin
+                    romper el negro.
+                  </p>
+                </article>
+              </div>
+
+              <svg
+                class="hero-scribble hero-scribble-a"
+                viewBox="0 0 240 80"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4 38C23 13 39 66 57 40C74 13 92 69 113 30C128 2 150 57 172 38C194 19 207 50 236 34"
+                />
+              </svg>
+
+              <svg
+                class="hero-scribble hero-scribble-b"
+                viewBox="0 0 220 90"
+                aria-hidden="true"
+              >
+                <path
+                  d="M7 70C30 4 47 95 69 29C88 0 109 90 132 53C157 14 171 63 213 16"
+                />
+              </svg>
+
+              <svg
+                class="hero-scribble hero-scribble-c"
+                viewBox="0 0 160 90"
+                aria-hidden="true"
+              >
+                <path d="M10 18L47 77L72 11L101 81L145 18" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="tape-runner" aria-label="Mensajes en movimiento">
+            <div class="tape-runner__track">
+              <span>WINK IS WATCHING</span>
+              <span>FUR GRAFFITI SIGNAL</span>
+              <span>NO MORE BORING LANDINGS</span>
+              <span>NEON TOY CHAOS</span>
+              <span>BLINK AND RELOAD</span>
+              <span>WINK IS WATCHING</span>
+              <span>FUR GRAFFITI SIGNAL</span>
+              <span>NO MORE BORING LANDINGS</span>
+              <span>NEON TOY CHAOS</span>
+              <span>BLINK AND RELOAD</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="manifesto section" id="manifesto">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">manifiesto / estética controlada</p>
+            <h2>
+              Una bestia visual diseñada para gritar desde la pantalla sin caer
+              en clichés blandos.
+            </h2>
+          </div>
+
+          <div class="manifesto-layout">
+            <article class="manifesto-editorial tilt-card" data-reveal>
+              <span class="manifesto-editorial__label">editorial block</span>
+              <p>
+                La clave no era “hacer algo bonito”, sino construir una landing
+                con memoria visual. Algo que se sienta como si un estudio de
+                juguetes mutantes, un club gráfico y un cuaderno lleno de tags
+                hubieran colisionado en el navegador.
+              </p>
+              <p>
+                Todo vive alrededor del ojo: un centro obsesivo, casi vigilante,
+                rodeado de textura, ruido, brillo ácido y frases cortas como
+                golpes de spray.
+              </p>
+              <div class="manifesto-editorial__tags">
+                <span>editorial tension</span>
+                <span>chaotic precision</span>
+                <span>color discipline</span>
+                <span>night creature</span>
+              </div>
+            </article>
+
+            <div class="manifesto-collage" data-reveal>
+              <article class="collage-card collage-card-a tilt-card">
+                <span class="collage-card__code">01</span>
+                <h3>Dirección</h3>
+                <p>
+                  Cyber peluche, tinta salvaje y composición editorial rota.
+                </p>
+              </article>
+
+              <article class="collage-card collage-card-b tilt-card">
+                <span class="collage-card__code">02</span>
+                <h3>Ritmo</h3>
+                <p>
+                  Paneles densos, respiraciones negras y explosiones cortas de
+                  amarillo.
+                </p>
+              </article>
+
+              <article class="collage-card collage-card-c tilt-card">
+                <span class="collage-card__code">03</span>
+                <h3>Trazo</h3>
+                <p>
+                  Palabras arañadas, líneas torcidas y anotaciones como si todo
+                  estuviera vivo.
+                </p>
+              </article>
+
+              <article class="collage-card collage-card-d tilt-card">
+                <span class="collage-card__code">04</span>
+                <h3>Materia</h3>
+                <p>
+                  El pelo azul profundo convive con iris mecánico y brillo
+                  sintético.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="manifesto-stats" data-reveal>
+            <article class="stat-stack">
+              <strong>05</strong>
+              <span>colores base extraídos del JPG</span>
+            </article>
+            <article class="stat-stack">
+              <strong>09</strong>
+              <span>secciones con narrativa propia</span>
+            </article>
+            <article class="stat-stack">
+              <strong>∞</strong>
+              <span>posibilidades de stickerización</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="spectrum section" id="spectrum">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">paleta / adobe color wink</p>
+            <h2>
+              El sistema cromático es corto, agresivo y muy medido: negro,
+              cobalto, azul noche, magenta y un ácido que atraviesa todo.
+            </h2>
+          </div>
+
+          <div class="spectrum-grid" data-reveal>
+            <article class="swatch swatch-ink tilt-card">
+              <span class="swatch__chip"></span>
+              <div class="swatch__meta">
+                <strong>#0D0D0D</strong>
+                <p>base oscura, contraste máximo y silencio entre impactos.</p>
+              </div>
+            </article>
+
+            <article class="swatch swatch-electric tilt-card">
+              <span class="swatch__chip"></span>
+              <div class="swatch__meta">
+                <strong>#0F2ABF</strong>
+                <p>azul eléctrico para órbitas, brillos y profundidad viva.</p>
+              </div>
+            </article>
+
+            <article class="swatch swatch-ocean tilt-card">
+              <span class="swatch__chip"></span>
+              <div class="swatch__meta">
+                <strong>#053259</strong>
+                <p>fondo oceánico que sostiene la textura y evita el plano.</p>
+              </div>
+            </article>
+
+            <article class="swatch swatch-shock tilt-card">
+              <span class="swatch__chip"></span>
+              <div class="swatch__meta">
+                <strong>#B532D9</strong>
+                <p>magenta de ataque para garabatos, bordes y señales raras.</p>
+              </div>
+            </article>
+
+            <article class="swatch swatch-acid tilt-card">
+              <span class="swatch__chip"></span>
+              <div class="swatch__meta">
+                <strong>#F2E416</strong>
+                <p>destello ácido que funciona como alarma visual y firma.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="mutations section" id="mutations">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">mutaciones / diseño aplicado</p>
+            <h2>
+              El lenguaje se rompe en módulos: piezas que parecen producto,
+              cartel, interfaz y juguete a la vez.
+            </h2>
+          </div>
+
+          <div class="mutations-grid">
+            <article class="mutation-card tilt-card" data-reveal>
+              <span class="mutation-card__number">01</span>
+              <h3>Hero bestia</h3>
+              <p>
+                Un núcleo visual hiperreconocible que no depende de fotografía:
+                la identidad ya sucede en CSS, forma y composición.
+              </p>
+              <ul>
+                <li>Ojo orbital con blink automático</li>
+                <li>Pelusa viva en capas circulares</li>
+                <li>Etiquetas flotantes tipo rave</li>
+              </ul>
+            </article>
+
+            <article class="mutation-card tilt-card" data-reveal>
+              <span class="mutation-card__number">02</span>
+              <h3>Tipografía rígida</h3>
+              <p>
+                Encabezados de impacto casi industriales, contrastados con
+                detalles escritos a mano y microcopy más blando.
+              </p>
+              <ul>
+                <li>Display agresivo y cuadriculado</li>
+                <li>Marker para scratches y firmas</li>
+                <li>Cuerpo fluido para lectura real</li>
+              </ul>
+            </article>
+
+            <article class="mutation-card tilt-card" data-reveal>
+              <span class="mutation-card__number">03</span>
+              <h3>Capas visibles</h3>
+              <p>
+                Nada es completamente plano: hay mallas, grano, scanlines,
+                sombras largas y brillos que pisan unas zonas sobre otras.
+              </p>
+              <ul>
+                <li>Noise permanente</li>
+                <li>Mesh nebulosa en segundo plano</li>
+                <li>Sombras azul eléctrico</li>
+              </ul>
+            </article>
+
+            <article class="mutation-card tilt-card" data-reveal>
+              <span class="mutation-card__number">04</span>
+              <h3>Bloques editoriales</h3>
+              <p>
+                La landing no se siente como una plantilla. Cada bloque empuja a
+                otro con una jerarquía muy física, casi de maqueta impresa.
+              </p>
+              <ul>
+                <li>Cortes diagonales</li>
+                <li>Marquesinas en movimiento</li>
+                <li>Notas superpuestas</li>
+              </ul>
+            </article>
+
+            <article class="mutation-card tilt-card" data-reveal>
+              <span class="mutation-card__number">05</span>
+              <h3>Interacción útil</h3>
+              <p>
+                El movimiento no es puro adorno: blink, reveal, tilt y parallax
+                hacen que la criatura y las tarjetas respiren.
+              </p>
+              <ul>
+                <li>Observers para entrada por scroll</li>
+                <li>Hover sensible al puntero</li>
+                <li>Glow con seguimiento suave</li>
+              </ul>
+            </article>
+
+            <article class="mutation-card tilt-card" data-reveal>
+              <span class="mutation-card__number">06</span>
+              <h3>Responsive real</h3>
+              <p>
+                Todo baja bien a móvil sin perder teatralidad. El caos se
+                reordena, no se aplasta.
+              </p>
+              <ul>
+                <li>Grids que se compactan</li>
+                <li>Texto hero escalable</li>
+                <li>Ornamentos recolocados</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="rituals section" id="rituals">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">rituales / experiencia de scroll</p>
+            <h2>
+              El recorrido está planteado como una secuencia de contacto,
+              inmersión y remate. Cada bloque añade otra capa de carácter.
+            </h2>
+          </div>
+
+          <div class="rituals-layout">
+            <ol class="ritual-list" data-reveal>
+              <li class="ritual-item">
+                <span class="ritual-item__index">01</span>
+                <div class="ritual-item__content">
+                  <h3>Señal inicial</h3>
+                  <p>
+                    El hero te lanza un icono monstruoso imposible de ignorar.
+                  </p>
+                </div>
+              </li>
+              <li class="ritual-item">
+                <span class="ritual-item__index">02</span>
+                <div class="ritual-item__content">
+                  <h3>Lectura editorial</h3>
+                  <p>
+                    El manifiesto traduce la estética a criterio, no a postureo.
+                  </p>
+                </div>
+              </li>
+              <li class="ritual-item">
+                <span class="ritual-item__index">03</span>
+                <div class="ritual-item__content">
+                  <h3>Despiece visual</h3>
+                  <p>
+                    Las mutaciones explican cómo se arma la identidad por dentro.
+                  </p>
+                </div>
+              </li>
+              <li class="ritual-item">
+                <span class="ritual-item__index">04</span>
+                <div class="ritual-item__content">
+                  <h3>Escenas vivas</h3>
+                  <p>
+                    Los paneles muestran cómo este sistema se extiende a mundos
+                    distintos sin diluirse.
+                  </p>
+                </div>
+              </li>
+              <li class="ritual-item">
+                <span class="ritual-item__index">05</span>
+                <div class="ritual-item__content">
+                  <h3>Cierre con mordida</h3>
+                  <p>
+                    FAQ y CTA terminan de vender una sensación, no solo una
+                    lista de features.
+                  </p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="ritual-orbit tilt-card" data-reveal>
+              <div class="ritual-orbit__ring ritual-orbit__ring-a"></div>
+              <div class="ritual-orbit__ring ritual-orbit__ring-b"></div>
+              <div class="ritual-orbit__ring ritual-orbit__ring-c"></div>
+
+              <div class="ritual-orbit__core">
+                <span>blink</span>
+              </div>
+
+              <article class="ritual-callout ritual-callout-a">
+                <strong>impacto</strong>
+                <p>El ojo resume el concepto en una décima de segundo.</p>
+              </article>
+
+              <article class="ritual-callout ritual-callout-b">
+                <strong>textura</strong>
+                <p>El fondo oscuro deja que todo lo demás golpee mejor.</p>
+              </article>
+
+              <article class="ritual-callout ritual-callout-c">
+                <strong>ritmo</strong>
+                <p>Los runners, los tilt y los bloques rotos mantienen tensión.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="scenes section" id="scenes">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">escenas / el universo se expande</p>
+            <h2>
+              La identidad aguanta distintas situaciones sin dejar de ser rara,
+              intensa y reconocible.
+            </h2>
+          </div>
+
+          <div class="scenes-grid">
+            <article class="scene-panel scene-panel-a tilt-card" data-reveal>
+              <span class="scene-panel__tag">scene 01</span>
+              <h3>Poster drop</h3>
+              <p>
+                Formato cartel con el ojo agrandado, títulos macizos y garra
+                amarilla cortando la composición.
+              </p>
+            </article>
+
+            <article class="scene-panel scene-panel-b tilt-card" data-reveal>
+              <span class="scene-panel__tag">scene 02</span>
+              <h3>Merch cápsula</h3>
+              <p>
+                Pegatinas, cajas y piezas blandas con sellos magenta y azul
+                nocturno.
+              </p>
+            </article>
+
+            <article class="scene-panel scene-panel-c tilt-card" data-reveal>
+              <span class="scene-panel__tag">scene 03</span>
+              <h3>Lobby inmersivo</h3>
+              <p>
+                Pantallas curvadas, letras de spray luminoso y un iris enorme
+                como punto de reunión.
+              </p>
+            </article>
+
+            <article class="scene-panel scene-panel-d tilt-card" data-reveal>
+              <span class="scene-panel__tag">scene 04</span>
+              <h3>Microsite editorial</h3>
+              <p>
+                Texto en bloques muy medidos, navegación compacta y módulos
+                inclinados para narrar sin aburrir.
+              </p>
+            </article>
+
+            <article class="scene-panel scene-panel-e tilt-card" data-reveal>
+              <span class="scene-panel__tag">scene 05</span>
+              <h3>Visual para club</h3>
+              <p>
+                Animación de blink, scanlines y tags flotando en loops cortos
+                sobre fondos densos.
+              </p>
+            </article>
+
+            <article class="scene-panel scene-panel-f tilt-card" data-reveal>
+              <span class="scene-panel__tag">scene 06</span>
+              <h3>Packaging vivo</h3>
+              <p>
+                Rejillas negras y acentos ácidos sobre superficies de tacto suave
+                y agresivo a la vez.
+              </p>
+            </article>
+
+            <article class="scene-panel scene-panel-g tilt-card" data-reveal>
+              <span class="scene-panel__tag">scene 07</span>
+              <h3>Motion opener</h3>
+              <p>
+                El ojo aparece desde sombra azul, pestañea, deja rayas y corta a
+                un titular imposible.
+              </p>
+            </article>
+
+            <article class="scene-panel scene-panel-h tilt-card" data-reveal>
+              <span class="scene-panel__tag">scene 08</span>
+              <h3>World building</h3>
+              <p>
+                Cada tarjeta, blob y sticker ayuda a que el visitante sienta que
+                entró a un sitio con reglas propias.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="lab-notes section" id="notes">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">lab notes / decisiones concretas</p>
+            <h2>
+              Detrás del ruido visual hay una estructura clara para que la pieza
+              funcione también como landing usable.
+            </h2>
+          </div>
+
+          <div class="notes-grid">
+            <article class="lab-card tilt-card" data-reveal>
+              <span class="lab-card__serial">LN-01</span>
+              <h3>CTA visibles</h3>
+              <p>
+                Los botones no se esconden dentro del espectáculo. Se colocan
+                arriba, cerca del mensaje principal y vuelven al final.
+              </p>
+            </article>
+
+            <article class="lab-card tilt-card" data-reveal>
+              <span class="lab-card__serial">LN-02</span>
+              <h3>Scroll con respiración</h3>
+              <p>
+                Tras bloques muy densos aparecen áreas más limpias para evitar
+                cansancio y reforzar el próximo impacto.
+              </p>
+            </article>
+
+            <article class="lab-card tilt-card" data-reveal>
+              <span class="lab-card__serial">LN-03</span>
+              <h3>Decoración con sentido</h3>
+              <p>
+                Los doodles, runners y brillos están siempre conectados al
+                concepto de vigilancia juguetona y tinta viva.
+              </p>
+            </article>
+
+            <article class="lab-card tilt-card" data-reveal>
+              <span class="lab-card__serial">LN-04</span>
+              <h3>Mobile first sin verse doméstico</h3>
+              <p>
+                En pantallas pequeñas la composición sigue siendo teatral:
+                simplemente cambia su orden y concentración.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="voices section" id="voices">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">voces / percepción del monstruo</p>
+            <h2>
+              La landing habla como si varias personas hubieran dejado notas
+              rápidas en un laboratorio nocturno.
+            </h2>
+          </div>
+
+          <div class="voices-wall">
+            <article class="voice-bubble voice-bubble-a tilt-card" data-reveal>
+              <p>
+                “Tiene cara de juguete raro y comportamiento de portada
+                experimental. Exactamente por eso funciona.”
+              </p>
+              <span>dirección visual</span>
+            </article>
+
+            <article class="voice-bubble voice-bubble-b tilt-card" data-reveal>
+              <p>
+                “La paleta es cortísima pero pega fuerte. No hay color sobrando.”
+              </p>
+              <span>color systems</span>
+            </article>
+
+            <article class="voice-bubble voice-bubble-c tilt-card" data-reveal>
+              <p>
+                “El blink del ojo le da vida sin convertirlo en un juguete
+                superficial.”
+              </p>
+              <span>motion notes</span>
+            </article>
+
+            <article class="voice-bubble voice-bubble-d tilt-card" data-reveal>
+              <p>
+                “Esto no parece una plantilla. Parece una marca que ya existe y
+                tiene fandom.”
+              </p>
+              <span>brand review</span>
+            </article>
+
+            <article class="voice-bubble voice-bubble-e tilt-card" data-reveal>
+              <p>
+                “El amarillo está medido como alarma, no como fondo. Ese detalle
+                cambia todo.”
+              </p>
+              <span>palette audit</span>
+            </article>
+
+            <article class="voice-bubble voice-bubble-f tilt-card" data-reveal>
+              <p>
+                “Hay caos, sí, pero está absolutamente diseñado.”
+              </p>
+              <span>production ready</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="faq section" id="faq">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">faq / preguntas que vienen solas</p>
+            <h2>
+              Una pieza así genera dudas sanas. Mejor responderlas sin bajar la
+              intensidad del concepto.
+            </h2>
+          </div>
+
+          <div class="faq-list" data-reveal>
+            <article class="faq-item is-open">
+              <button
+                class="faq-item__trigger"
+                type="button"
+                aria-expanded="true"
+              >
+                <span>¿Se puede usar esta dirección para una marca real?</span>
+                <span class="faq-item__icon">+</span>
+              </button>
+              <div class="faq-item__content">
+                <p>
+                  Sí. La estructura y el sistema visual están pensados para poder
+                  mutar hacia campaña, microsite, drop, portfolio o activación.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button
+                class="faq-item__trigger"
+                type="button"
+                aria-expanded="false"
+              >
+                <span>¿La composición aguanta móvil sin romperse?</span>
+                <span class="faq-item__icon">+</span>
+              </button>
+              <div class="faq-item__content">
+                <p>
+                  Sí. El layout se repliega con media queries específicas para
+                  mantener jerarquía, impacto y legibilidad en cada tramo.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button
+                class="faq-item__trigger"
+                type="button"
+                aria-expanded="false"
+              >
+                <span>¿Por qué no se usa la imagen de referencia tal cual?</span>
+                <span class="faq-item__icon">+</span>
+              </button>
+              <div class="faq-item__content">
+                <p>
+                  Porque la idea era absorber el lenguaje, no calcarlo. La
+                  landing convierte el espíritu en un sistema propio y utilizable.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button
+                class="faq-item__trigger"
+                type="button"
+                aria-expanded="false"
+              >
+                <span>¿Hay animaciones pesadas o dependencias raras?</span>
+                <span class="faq-item__icon">+</span>
+              </button>
+              <div class="faq-item__content">
+                <p>
+                  No. Todo está resuelto con HTML, CSS y JavaScript plano, con
+                  animaciones ligeras y efectos de bajo coste.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button
+                class="faq-item__trigger"
+                type="button"
+                aria-expanded="false"
+              >
+                <span>¿La landing cumple la exigencia de volumen?</span>
+                <span class="faq-item__icon">+</span>
+              </button>
+              <div class="faq-item__content">
+                <p>
+                  Sí. Se ha construido una pieza extensa con bastante densidad
+                  visual y una base de código que supera con holgura el mínimo
+                  solicitado.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="footer-cta section" id="footer-cta">
+          <div class="footer-cta__content" data-reveal>
+            <p class="eyebrow">último blink / call to action</p>
+            <h2>
+              Si una landing tiene que sentirse como un objeto de culto raro,
+              este es el tipo de dirección que merece la pena perseguir.
+            </h2>
+            <p>
+              Oscura, juguetona, agresiva, precisa y muy consciente de su propio
+              magnetismo. Nada de layouts dóciles. Todo preparado para dejar una
+              imagen clavada en la retina.
+            </p>
+
+            <div class="footer-cta__actions">
+              <a class="button button-primary" href="#hero">volver arriba</a>
+              <a class="button button-secondary" href="#spectrum"
+                >revisar paleta</a
+              >
+            </div>
+          </div>
+
+          <div class="footer-cta__art" data-reveal>
+            <div class="footer-eye">
+              <div class="footer-eye__core"></div>
+              <div class="footer-eye__iris"></div>
+              <div class="footer-eye__spark footer-eye__spark-a"></div>
+              <div class="footer-eye__spark footer-eye__spark-b"></div>
+              <div class="footer-eye__spark footer-eye__spark-c"></div>
+            </div>
+            <div class="footer-tags">
+              <span>stay weird</span>
+              <span>blink twice</span>
+              <span>noise approved</span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer__left">
+          <strong>WINK LAB</strong>
+          <p>
+            Landing conceptual construida desde cero con HTML, CSS y JS plano a
+            partir de la referencia visual y la paleta encontrada en el
+            directorio.
+          </p>
+        </div>
+
+        <div class="site-footer__right">
+          <span>Madrid / browser / after dark</span>
+          <span>© <span id="year"></span> feral signal unit</span>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

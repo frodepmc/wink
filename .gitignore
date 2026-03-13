@@ -1,0 +1,3 @@
+node_modules/
+playwright-audit/
+npm-debug.log*
